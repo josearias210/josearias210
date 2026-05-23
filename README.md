@@ -1,37 +1,37 @@
 # Jose Antonio Arias Rodriguez
 
-**Senior .NET Developer | Azure DevOps | Backend Architecture | Practical AI Integration**
+**Desarrollador .NET Senior | Azure DevOps | Arquitectura Backend | Integracion practica de IA**
 
-I build backend, cloud and automation solutions in the Microsoft ecosystem, with a strong focus on C#, .NET, Azure, Azure DevOps, CI/CD, APIs, identity, observability and practical AI implementation for business processes.
+Desarrollo soluciones backend, cloud y automatizacion en el ecosistema Microsoft, con foco en C#, .NET, Azure, Azure DevOps, CI/CD, APIs, identidad, observabilidad e implementacion practica de IA para procesos de negocio.
 
-My current positioning is hands-on senior engineering: designing solutions, implementing production-ready backends, improving delivery pipelines, integrating cloud services and helping teams adopt better engineering practices.
+Mi posicionamiento principal es senior hands-on: diseno soluciones, implemento backends listos para produccion, mejoro pipelines de entrega, integro servicios cloud y ayudo a equipos a adoptar mejores practicas de ingenieria.
 
-## Focus
+## Enfoque
 
-- Backend development with C#, .NET, ASP.NET Core, Entity Framework Core and SQL Server.
-- Cloud solutions with Azure PaaS, Azure Functions, Azure Service Bus, Azure Storage, Azure SQL, API Management and App Services.
-- DevOps implementation with Azure DevOps, GitHub Actions, CI/CD, Docker and deployment automation.
-- Architecture for APIs, microservices, vertical slices, distributed systems, identity and observability.
-- Practical AI integrations using LLMs, RAG, agents, n8n, document processing and business automation.
+- Desarrollo backend con C#, .NET, ASP.NET Core, Entity Framework Core y SQL Server.
+- Soluciones cloud con Azure PaaS, Azure Functions, Azure Service Bus, Azure Storage, Azure SQL, API Management y App Services.
+- Implementacion DevOps con Azure DevOps, GitHub Actions, CI/CD, Docker y automatizacion de despliegues.
+- Arquitectura de APIs, microservicios, vertical slices, sistemas distribuidos, identidad y observabilidad.
+- Integraciones practicas de IA con LLMs, RAG, agentes, n8n, procesamiento de documentos y automatizacion de negocio.
 
-## Public Work
+## Trabajo Publico
 
-- [Programemos.net](https://programemos.net/) - Spanish technical blog about .NET, Azure, architecture, DevOps and AI.
-- [dotnet-vertical-slice-best-practices](https://github.com/josearias210/dotnet-vertical-slice-best-practices) - agent skill for building .NET backends with Vertical Slice Architecture, CQRS, validation, EF Core and GitHub Actions.
-- [VerticalSliceClean.Template](https://github.com/josearias210/VerticalSliceClean.Template) - .NET API template with Clean Architecture, Vertical Slice, JWT, EF Core, MediatR, FluentValidation, Serilog, OpenTelemetry, Docker Compose, PostgreSQL, Seq and Jaeger.
-- [DDD](https://github.com/josearias210/DDD) - C# utilities for domain-driven design patterns.
-- [Retail](https://github.com/josearias210/Retail) - Azure Functions, C#, DDD, EF Core, SQL Server and Azure Service Bus sample for asynchronous order creation.
+- [Programemos.net](https://programemos.net/) - blog tecnico en espanol sobre .NET, Azure, arquitectura, DevOps e IA.
+- [dotnet-vertical-slice-best-practices](https://github.com/josearias210/dotnet-vertical-slice-best-practices) - skill para agentes de codigo que construyen backends .NET con Vertical Slice Architecture, CQRS, validacion, EF Core y GitHub Actions.
+- [VerticalSliceClean.Template](https://github.com/josearias210/VerticalSliceClean.Template) - template de API .NET con Clean Architecture, Vertical Slice, JWT, EF Core, MediatR, FluentValidation, Serilog, OpenTelemetry, Docker Compose, PostgreSQL, Seq y Jaeger.
+- [DDD](https://github.com/josearias210/DDD) - utilidades C# para patrones de Domain-Driven Design.
+- [Retail](https://github.com/josearias210/Retail) - ejemplo con Azure Functions, C#, DDD, EF Core, SQL Server y Azure Service Bus para creacion asincrona de ordenes.
 
-## Certifications
+## Certificaciones
 
 - [Microsoft Certified: DevOps Engineer Expert](https://learn.microsoft.com/api/credentials/share/es-es/josearias210/6F55DFB6B155F2B?sharingId)
 - [Microsoft Certified: Azure Developer Associate](https://learn.microsoft.com/es-es/users/josearias210/credentials/e5bff533fb5a5474)
 
-## Core Stack
+## Stack Principal
 
 `C#` `.NET` `ASP.NET Core` `Entity Framework Core` `SQL Server` `Azure` `Azure DevOps` `GitHub Actions` `CI/CD` `Docker` `Kubernetes` `Microservices` `Azure Functions` `Azure Service Bus` `Azure Storage` `Azure SQL` `Azure API Management` `Microsoft Entra ID` `OAuth` `OpenID Connect` `JWT` `OpenTelemetry` `n8n` `LLMs` `RAG`
 
-## Contact
+## Contacto
 
 - LinkedIn: [jose-antonio-arias-rodriguez](https://www.linkedin.com/in/jose-antonio-arias-rodriguez/)
 - Blog: [Programemos.net](https://programemos.net/)
