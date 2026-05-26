@@ -20,7 +20,7 @@ Mi posicionamiento principal es senior hands-on: diseno soluciones, implemento b
 - [dotnet-vertical-slice-best-practices](https://github.com/josearias210/dotnet-vertical-slice-best-practices) - skill para agentes de codigo que construyen backends .NET con Vertical Slice Architecture, CQRS, validacion, EF Core y GitHub Actions.
 - [VerticalSliceClean.Template](https://github.com/josearias210/VerticalSliceClean.Template) - template de API .NET con Clean Architecture, Vertical Slice, JWT, EF Core, MediatR, FluentValidation, Serilog, OpenTelemetry, Docker Compose, PostgreSQL, Seq y Jaeger.
 - [DDD](https://github.com/josearias210/DDD) - utilidades C# para patrones de Domain-Driven Design.
-- [Retail](https://github.com/josearias210/Retail) - ejemplo con Azure Functions, C#, DDD, EF Core, SQL Server y Azure Service Bus para creacion asincrona de ordenes.
+- [Pomodoro](https://github.com/josearias210/Pomodoro) - Aplicacion Pomodoro para Android usando MAUI
 
 ## Certificaciones
 
